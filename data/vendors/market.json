@@ -1602,11 +1602,11 @@
       ]
     },
     {
-      "itemName": "Health Restore Blueprint",
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/SelfHealBlueprint",
       "price": [
         {
           "currency": "credits",
-          "amount": 1500
+          "amount": 150
         }
       ]
     },

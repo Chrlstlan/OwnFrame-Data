@@ -324,18 +324,6 @@
       }
     },
     {
-      "itemName": "Resonating Quake",
-      "price": [
-        {
-          "currency": "standing",
-          "amount": 25000
-        }
-      ],
-      "requires": {
-        "rank": 5
-      }
-    },
-    {
       "item": "/Lotus/Powersuits/Sentient/SentientWhirlwindAugmentCard",
       "price": [
         {
@@ -889,18 +877,6 @@
     },
     {
       "item": "/Lotus/Powersuits/Trapper/ZapTrapAugmentCard",
-      "price": [
-        {
-          "currency": "standing",
-          "amount": 25000
-        }
-      ],
-      "requires": {
-        "rank": 5
-      }
-    },
-    {
-      "itemName": "Repelling Bastille",
       "price": [
         {
           "currency": "standing",
