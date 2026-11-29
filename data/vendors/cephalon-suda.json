@@ -1,6 +1,6 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Entered 2026-11-28 from an in-game list (facts cross-checked with the Warframe Wiki). Squad restore and Specter blueprints are set by uniqueName (the export repeats those names).",
+  "_comment": "Entered 2026-11-28 (facts from the Warframe Wiki, not checked in game). Squad restore and Specter blueprints are set by uniqueName (the export repeats those names).",
   "id": "cephalon-suda",
   "name": "Cephalon Suda",
   "syndicate": "cephalon-suda",

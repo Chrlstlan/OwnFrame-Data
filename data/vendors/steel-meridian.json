@@ -1,6 +1,6 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Offers entered 2026-10-25, completed 2026-11-22 from an in-game list, checked in game for ranks 1-3 (ranks 4-5 not re-checked yet). Not in the catalog yet: Abyssal Beacon, Relic Pack, Meridian Armor Set (a bundle of three armor pieces). Squad Health Restore (Large) Blueprint is set by uniqueName (the export has two blueprints of that name).",
+  "_comment": "Offers entered 2026-10-25, completed 2026-11-22 (facts from the Warframe Wiki; ranks 1-3 checked in game, ranks 4-5 not). Not in the catalog yet: Abyssal Beacon, Relic Pack, Meridian Armor Set (a bundle of three armor pieces). Squad Health Restore (Large) Blueprint is set by uniqueName (the export has two blueprints of that name).",
   "id": "steel-meridian",
   "name": "Steel Meridian",
   "syndicate": "steel-meridian",

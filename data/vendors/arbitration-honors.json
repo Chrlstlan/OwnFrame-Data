@@ -1,6 +1,6 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Entered 2026-11-28 from an in-game list (facts cross-checked with the Warframe Wiki). Sold at the Arbitration Honors console in every Relay; prices in Vitus Essence. Archgun Riven Mod is set by uniqueName (veiled riven), Adaptation too (the export has a second mod of that name).",
+  "_comment": "Entered 2026-11-28 (facts from the Warframe Wiki, not checked in game). Sold at the Arbitration Honors console in every Relay; prices in Vitus Essence. Archgun Riven Mod is set by uniqueName (veiled riven), Adaptation too (the export has a second mod of that name).",
   "id": "arbitration-honors",
   "name": "Arbitration Honors",
   "location": {

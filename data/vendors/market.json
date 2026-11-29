@@ -1,6 +1,6 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "In-game Market (Orbiter). Only blueprints for credits — the Foundry needs those; finished items for platinum are left out. Entered 2026-10-25.",
+  "_comment": "In-game Market (Orbiter). Offers for credits; finished items for platinum are left out. Entered 2026-10-25, completed 2026-11-29 (facts from the Warframe Wiki, not checked in game). Blueprints whose name the export repeats are set by uniqueName.",
   "id": "market",
   "name": "Market",
   "location": {
@@ -8,6 +8,573 @@
   },
   "stock": "fixed",
   "offers": [
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/EmberBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/AnimaAnimusBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/FrostBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/MagBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/NyxBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/TrinityBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/GaussBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/GunslingerBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/PaladinBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/AshBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/ExcaliburBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/GrendelBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/RangerBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/KhoraBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/MagicianBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/LOKIBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/HarlequinBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/NovaBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/RhinoBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/SarynBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/BerserkerBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/TrapperBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/SentientBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 50000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/HydroidBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 50000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/WarframeRecipes/NecroBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 100000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/BoltorBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/BurstonRifleBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnAssaultRifleBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TnGlassShotgunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/AntlerBowBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/CrpShapeBlastShotgunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnSparkRifleBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/LatronBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/InfCernosBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TnoMiterBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/HuntingBowBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/FiveShotSniperBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TennoTommyGunRifleBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/DrakeRifleBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnSniperRifleBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ZhugeBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TnHeavyShotgunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/WispRifleBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/QuadShotgunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/RevenantShotgunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/DoubleBarrelShotgunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ArchLongRifleBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrineerFlakCannonBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrineerM16RifleBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrenadeLauncherBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/DerelictCernosBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/CorpusUMPBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnGrenadeLauncherBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnCannonWeaponBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ArchCannonBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ArchBurstGunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ArchHeavyPistolsBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnHarpoonGunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 40000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnBurstRifleBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 40000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GarudaCrossbowBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 40000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TennoDoubleBarrelShotgunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 40000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TennoSniperRifleBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 40000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TennoARBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 50000
+        }
+      ]
+    },
     {
       "item": "/Lotus/Types/Recipes/Weapons/AFurisBlueprint",
       "price": [
@@ -19,6 +586,60 @@
     },
     {
       "item": "/Lotus/Types/Recipes/Weapons/AkBoltoBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/BoltoBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/BroncoBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/FurisBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TennoStarsBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/KunaiBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TwinViperBlueprint",
       "price": [
         {
           "currency": "credits",
@@ -41,6 +662,1042 @@
         {
           "currency": "credits",
           "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/AklexBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/AksomatiBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/HarlequinPistolsBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/CorpusMinigunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GlassKunaiBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TnPriestPistolBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnHeavyPistolBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/MagnumBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TnBardPistolBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/CrpBlastorWeaponBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/CrpAirPistolArrayBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/LiDaggerBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrineerGooGunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TwinGrakatasBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrineerLightPistolBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/CorpusHandRocketLauncherBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/QuillDartgunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ProteaSMGWeaponBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnHeatGunBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnQueenGuardDualPistolsBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/InfestedDartPistolBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/RevolverPistolBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ReconnasorBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/AutoCrossBowBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 40000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnTorpedoPistolBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 40000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnAmphisPistolBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 40000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/DualMagnusBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 50000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/DualVastosBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 50000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnStaffBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GauntletBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/StaffBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/DualHeatSwordBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/DualAxeBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/HammerBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/FuraxBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GreatSwordBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/InfestedKogakeBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/KogakeBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/MireSwordBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/KickPunchWeaponBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/AxeBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/IceHammerBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/SkanaSwordBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnDualFireAxeBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrineerWhipBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/BoltonfaBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/SingleStaffBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/PacifistShieldSwordBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/DualEtherSwordBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/EtherSwordBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/DualDaggerBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/CrpShockGripWhipBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnBoomerangBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TennoKrisBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/BoomerangBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TennoCutlassBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/NunchakuBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/PolearmBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TennoGunbladeBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GrnClawsBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TnoGunbladeAutomaticBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TnTwoHandedKatanaBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TnoMonkStaffBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/GlassHammerBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 20000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TnoRapierBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/DualCleaversBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/QuillDualSwordBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/DualSkanaSwordBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TennoGreatSwordBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Weapons/ClanTech/Chemical/GrnEgyptSwdBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/InfTipedoBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/PaladinMaceBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/BrawlerKnucklesBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 25000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/CorpusHammerWeaponBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ConvertKatanaBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/CorpusWhipBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 30000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ArchHookSwordBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ArchSwordShieldBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ArchScytheBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ArchAxeBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/ArchHammerBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 35000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/DualKamasBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 40000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/SingleKamaBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 40000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/EtherScytheBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 50000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/InfNunchuckBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 50000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/CrpTonfaBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 55000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Weapons/TennoTonfaBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 65000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/SentinelRecipes/TnSentinelCrossBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 5000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Kubrow/BlankTraitPrintBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 50000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/Kubrow/EggHatcherBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 50000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/SentinelRecipes/CarrierSentinelBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 100000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/SentinelRecipes/DethCubeSentinelBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 100000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/SentinelRecipes/ArcTrapSentinelBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 100000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/SentinelRecipes/ShadeSentinelBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 100000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Recipes/SentinelRecipes/WyrmSentinelBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 100000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/FomorianNegatorBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 5000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/CipherBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 500
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/TeamAmmoTotemBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 500
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/TeamEnergyTotemBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 500
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/TeamHealTotemBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 500
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/TeamShieldTotemBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 500
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/Toxins/NightCommonAntitoxinBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 1500
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/Toxins/DayCommonAntitoxinBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 1500
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/Toxins/DayUnCommonAntitoxinBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 1500
+        }
+      ]
+    },
+    {
+      "itemName": "Health Restore Blueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 1500
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/Toxins/RareAntitoxinBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 1500
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/Toxins/NightUnCommonAntitoxinBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 1500
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/Toxins/SoloRareAntitoxinBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 1500
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/TenCipherBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 250000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/TenTeamAmmoTotemBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 250000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/TenTeamEnergyTotemBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 250000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/TenTeamHealTotemBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 250000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/StoreItems/Consumables/Restoratives/TenTeamShieldTotemBlueprint",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 250000
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Restoratives/Consumable/Scanner",
+      "quantity": 25,
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 500
+        }
+      ]
+    },
+    {
+      "item": "/Lotus/Types/Restoratives/Consumable/FireWorksSingle",
+      "price": [
+        {
+          "currency": "credits",
+          "amount": 5000
         }
       ]
     }

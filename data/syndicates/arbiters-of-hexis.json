@@ -1,6 +1,6 @@
 {
   "$schema": "../../schema/syndicate.schema.json",
-  "_comment": "Ranks, rank-up costs and alignments entered 2026-11-28 from an in-game list (facts cross-checked with the Warframe Wiki). Still open: standingSources.",
+  "_comment": "Ranks, rank-up costs and alignments entered 2026-11-28 (facts from the Warframe Wiki, not checked in game). Still open: standingSources.",
   "id": "arbiters-of-hexis",
   "name": "Arbiters of Hexis",
   "group": "faction",
