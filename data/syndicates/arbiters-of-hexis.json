@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/syndicate.schema.json",
-  "_comment": "Ranks, rank-up costs and alignments entered 2026-11-28 (checked in game, single entries still open). Still open: standingSources.",
   "id": "arbiters-of-hexis",
   "name": "Arbiters of Hexis",
   "group": "faction",

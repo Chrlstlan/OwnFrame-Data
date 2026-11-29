@@ -1000,6 +1000,5 @@
     "/Lotus/Weapons/VoidTrader/PrismaGrakata",
     "/Lotus/Weapons/VoidTrader/PrismaSkana",
     "/Lotus/Weapons/VoidTrader/VTDetron"
-  ],
-  "_comment": "Every Warframe, weapon and companion uniqueName the update detector has seen (scripts/detect-updates.mjs). Generated — do not edit by hand."
+  ]
 }

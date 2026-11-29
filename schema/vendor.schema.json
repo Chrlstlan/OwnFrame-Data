@@ -11,9 +11,6 @@
       "type": "string",
       "description": "Optional relative path to this schema, for editor autocompletion."
     },
-    "_comment": {
-      "type": "string"
-    },
     "id": { "$ref": "common.schema.json#/definitions/id" },
     "name": {
       "type": "string",

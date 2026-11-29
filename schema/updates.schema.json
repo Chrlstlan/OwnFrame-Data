@@ -6,7 +6,6 @@
   "required": ["updates"],
   "additionalProperties": false,
   "properties": {
-    "_comment": { "type": "string" },
     "_source": {
       "description": "Public Export file hashes (index_en.txt) the item lists were last checked against — lets the detector skip unchanged exports.",
       "type": "object",

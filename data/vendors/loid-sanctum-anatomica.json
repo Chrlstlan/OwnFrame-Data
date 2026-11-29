@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Entered 2026-11-08 from in-game notes. Rank requirements not recorded unless noted. Loid at the Necralisk (Necraloid) is a separate file: loid.json. Arcane collections are not in the catalog yet; their contents are not modelled. The 100,000 Credits offer is left out (credits are no catalog item). Voca trade-ins live in cavia.json standingTrades.",
   "id": "loid-sanctum-anatomica",
   "name": "Loid",
   "location": {

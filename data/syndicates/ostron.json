@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/syndicate.schema.json",
-  "_comment": "Ranks entered 2026-11-22 from in-game notes; cap and rank-up cost of Kin added 2026-11-29. Still open: standing caps of ranks 0, 2 and 3, rank-up costs of ranks 1, 3 and 4, standing sources.",
   "id": "ostron",
   "name": "Ostron",
   "group": "open-world",

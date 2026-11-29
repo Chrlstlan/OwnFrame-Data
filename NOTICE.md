@@ -12,6 +12,7 @@ Warframe content.
 | Item images | Digital Extremes official Public Export image CDN (`content.warframe.com/PublicExport`) |
 | Drop tables (missions, enemies, relics) | Digital Extremes official drop data |
 | Tradable item slugs | [warframe.market](https://warframe.market) public item data |
+| Slot polarities (`data/polarities.json`) | Community-maintained item snapshot (polarity data only) |
 | Per-locale name overlays | Digital Extremes localized Public Exports, plus community corrections |
 | Vendor offers, syndicate ranks and rank-up costs (`data/vendors/`, `data/syndicates/`) | Partly recorded in game, partly taken from the [Warframe Wiki](https://wiki.warframe.com) (facts only, no wiki text) |
 

@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Offers entered 2026-10-28. Also takes Voidplumes and Universal Medallions for Holdfasts standing (see the-holdfasts.json).",
   "id": "archimedean-yonta",
   "name": "Archimedean Yonta",
   "location": {

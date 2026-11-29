@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Offers entered 2026-10-25, completed 2026-11-08 from in-game notes, Honoria shop included. Set by uniqueName where DE's export carries the name twice: Sagek Prime Barrel Blueprint (an unused stock blueprint has the same name), Entrati Lanthorn (Zariman resource, not the lab bundle), Steel Essence, Salvage, Who Devours All Honoria (trailing space in the export). Descendia Arcane Collection and Insign Bundle are not in the catalog yet.",
   "id": "roathe",
   "name": "Roathe",
   "location": {

@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Entered 2026-11-08 from in-game notes. Rank requirements not recorded unless noted. Browse Items is a weekly random selection; the list is what was offered that week, not the full pool. Zid-An mods and the Tektolyst Artifacts are not in the catalog yet.",
   "id": "marie",
   "name": "Marie",
   "location": {

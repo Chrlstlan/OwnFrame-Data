@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Converted from an earlier vendor list on 2026-10-25, prices and full stock added 2026-11-08 from in-game notes. Lavos ranks from the earlier vendor list. Cedo parts are catalog components (DE has no separate part blueprints).",
   "id": "father",
   "name": "Father",
   "syndicate": "entrati",

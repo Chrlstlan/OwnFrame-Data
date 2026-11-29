@@ -121,8 +121,6 @@ async function main() {
     }
   }
 
-  known._comment ??=
-    'Every Warframe, weapon and companion uniqueName the update detector has seen (scripts/detect-updates.mjs). Generated — do not edit by hand.'
   known.items = [...allNames].sort()
   updates._source = source
 

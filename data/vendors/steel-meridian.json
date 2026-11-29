@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Offers entered 2026-10-25, completed 2026-11-22 (checked in game, single entries still open). Not in the catalog yet: Abyssal Beacon, Relic Pack, Meridian Armor Set (a bundle of three armor pieces). Squad Health Restore (Large) Blueprint is set by uniqueName (the export has two blueprints of that name).",
   "id": "steel-meridian",
   "name": "Steel Meridian",
   "syndicate": "steel-meridian",

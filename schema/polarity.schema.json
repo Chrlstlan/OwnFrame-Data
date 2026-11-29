@@ -4,9 +4,6 @@
   "description": "Validates data/polarities.json: community-corrected pre-installed slot polarities for Warframes and weapons. Keys are item uniqueNames (exactly the catalog's uniqueName field, stable across all item locales). _-prefixed keys are file metadata, not data entries.",
   "type": "object",
   "properties": {
-    "_comment": {
-      "type": "string"
-    },
     "_format": {
       "type": "string"
     },

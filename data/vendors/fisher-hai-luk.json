@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Entered 2026-11-22 from in-game notes. Offers without a rank requirement: rank not recorded yet. Boot Trophy Blueprint is set by uniqueName (Cetus version; Fortuna has one of the same name).",
   "id": "fisher-hai-luk",
   "name": "Fisher Hai-Luk",
   "syndicate": "ostron",

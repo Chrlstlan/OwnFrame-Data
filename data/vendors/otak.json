@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Entered 2026-11-08 from in-game notes. Rank requirements not recorded unless noted. Refinement blueprints yield several units per craft (x20, x10 …); the offer is one blueprint. Steflos Receiver added 2026-11-08 (confirmed in game). Relic Pack is not in the catalog yet.",
   "id": "otak",
   "name": "Otak",
   "syndicate": "entrati",

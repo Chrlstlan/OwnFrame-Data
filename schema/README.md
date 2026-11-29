@@ -21,5 +21,5 @@ pipeline.
 Schemas also serve as the format documentation — each field carries a
 description. Start reading at the schema for the file you want to consume.
 
-Keys prefixed with `_` (e.g. `_comment`) are file metadata, not data entries —
+Keys prefixed with `_` (e.g. `_source`) are file metadata, not data entries —
 the schemas accept them separately.

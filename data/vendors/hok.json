@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Entered 2026-11-22 from in-game notes. Offers without a rank requirement: rank not recorded yet. Zaw forging, Gild, Provide, Entitle and the daily Zaw are services, not items, and are left out.",
   "id": "hok",
   "name": "Hok",
   "syndicate": "ostron",

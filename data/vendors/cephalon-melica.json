@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Offers entered 2026-10-25 (German names, resolved via the German catalog). Location and remaining offers still to fill.",
   "id": "cephalon-melica",
   "name": "Cephalon Melica",
   "location": {

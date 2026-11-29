@@ -1,5 +1,4 @@
 {
-  "_comment": "Items each Warframe update added, newest first — feeds the apps' \"New\" strip and the update stamp on published builds. Item lists are detected by scripts/detect-updates.mjs from DE's Public Export; version, name and date are set by hand in the detection pull request (titles and dates from warframe.com/updates).",
   "_source": {
     "ExportWarframes_en.json": "00_AIDVHigS64IrZQVY2GdWfg",
     "ExportWeapons_en.json": "00_RcEdsq5S+l61BkfnQuzJFw",

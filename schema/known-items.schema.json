@@ -6,7 +6,6 @@
   "required": ["items"],
   "additionalProperties": false,
   "properties": {
-    "_comment": { "type": "string" },
     "items": {
       "type": "array",
       "uniqueItems": true,

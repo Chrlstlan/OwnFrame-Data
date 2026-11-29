@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/syndicate.schema.json",
-  "_comment": "Ranks and alignments entered 2026-10-25; standing caps and rank-up costs 2026-11-22 (checked in game). Still open: standingSources.",
   "id": "steel-meridian",
   "name": "Steel Meridian",
   "group": "faction",

@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Offers entered 2026-10-28. Required ranks still unknown.",
   "id": "cavalero",
   "name": "Cavalero",
   "syndicate": "the-holdfasts",

@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Entered 2026-11-11 from in-game notes. Price is what a player pays to replicate a blueprint once the clan has researched it. Research costs (resources, time, prerequisite research, clan-size multipliers) are not modelled here yet. Air Support Charges Blueprint is set by uniqueName: the export has a x1 and a x100 blueprint with the same name; this is the x100 one.",
   "id": "tenno-lab",
   "name": "Tenno Lab",
   "location": {

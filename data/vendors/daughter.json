@@ -1,6 +1,5 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Entered 2026-11-08 from in-game notes. Rank requirements not recorded unless noted.",
   "id": "daughter",
   "name": "Daughter",
   "syndicate": "entrati",
