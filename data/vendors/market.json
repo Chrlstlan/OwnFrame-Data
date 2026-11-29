@@ -1,6 +1,6 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "In-game Market (Orbiter). Offers for credits; finished items for platinum are left out. Entered 2026-10-25, completed 2026-11-29 (facts from the Warframe Wiki, not checked in game). Blueprints whose name the export repeats are set by uniqueName.",
+  "_comment": "In-game Market (Orbiter). Offers for credits; finished items for platinum are left out. Entered 2026-10-25, completed 2026-11-29 (checked in game, single entries still open). Blueprints whose name the export repeats are set by uniqueName.",
   "id": "market",
   "name": "Market",
   "location": {

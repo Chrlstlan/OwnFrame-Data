@@ -1,6 +1,6 @@
 {
   "$schema": "../../schema/syndicate.schema.json",
-  "_comment": "Ranks and rank-up costs entered 2026-11-28 (facts from the Warframe Wiki, not checked in game). Alignments so far only the mirror of Arbiters of Hexis. Still open: other alignments, standingSources.",
+  "_comment": "Ranks and rank-up costs entered 2026-11-28 (checked in game, single entries still open). Alignments so far only the mirror of Arbiters of Hexis. Still open: other alignments, standingSources.",
   "id": "cephalon-suda",
   "name": "Cephalon Suda",
   "group": "faction",

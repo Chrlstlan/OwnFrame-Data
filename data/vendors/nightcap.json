@@ -1,6 +1,6 @@
 {
   "$schema": "../../schema/vendor.schema.json",
-  "_comment": "Entered 2026-11-28 (facts from the Warframe Wiki, not checked in game). Wares and Nursery; prices in Fergolyte. Nursery decorations have no rank requirement. Set by uniqueName where the export name differs (trailing spaces, spacing, Dragonlily spelling): Reeking Puffball, Autumn Tuvul Sapling, Bush Cluster, Ficus Tree, Ghost Bush, Grass Tuft, Moonlight/Sunlight Dragonlily Decoration.",
+  "_comment": "Entered 2026-11-28 (checked in game, single entries still open). Wares and Nursery; prices in Fergolyte. Nursery decorations have no rank requirement. Set by uniqueName where the export name differs (trailing spaces, spacing, Dragonlily spelling): Reeking Puffball, Autumn Tuvul Sapling, Bush Cluster, Ficus Tree, Ghost Bush, Grass Tuft, Moonlight/Sunlight Dragonlily Decoration.",
   "id": "nightcap",
   "name": "Nightcap",
   "syndicate": "nightcap",
