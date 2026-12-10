@@ -1,10 +1,25 @@
 {
   "_source": {
-    "ExportWarframes_en.json": "00_AIDVHigS64IrZQVY2GdWfg",
-    "ExportWeapons_en.json": "00_RcEdsq5S+l61BkfnQuzJFw",
-    "ExportSentinels_en.json": "00_8iGr2T9MTskXt5zeKEVNmQ"
+    "ExportWarframes_en.json": "00_-o+iVPTB1PNWoj1nuo00qw",
+    "ExportWeapons_en.json": "00_m--JDprMmNiS9CcH+ppE4Q",
+    "ExportSentinels_en.json": "00_lX0FdkN24SxKllXH9ZY1mw"
   },
   "updates": [
+    {
+      "version": "45.0",
+      "name": "Update 45: Tau",
+      "date": "2026-12-09",
+      "items": [
+        "/Lotus/Powersuits/Brysko/Brysko",
+        "/Lotus/Powersuits/Brysko/Hound/BryskoHoundSuit",
+        "/Lotus/Powersuits/PaxDuviricus/KullervoPrime",
+        "/Lotus/Weapons/Sentients/SentBryskoShotgun/SentBryskoShotgunPlayer",
+        "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeaponPlayer",
+        "/Lotus/Weapons/Sentients/SentEntTonfa/SentEntTonfaWeapon",
+        "/Lotus/Weapons/Tenno/LongGuns/PrimeRauta/PrimeRauta",
+        "/Lotus/Weapons/Tenno/Melee/Swords/PrimeVitrica/PrimeVitrica"
+      ]
+    },
     {
       "version": "44.0",
       "name": "Update 44: Iceblade of Narin",
